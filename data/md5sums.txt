@@ -1,5 +1,5 @@
-2fc7e156d87126033c6bfce7918afc40  ./README.md
-4b9999da35d38e3367addcea774a3879  ./download_data.sh
+e85c1320409398a7df93e31e9eb6f64f  ./README.md
+a6892b8580e6042a0b6f7a939ffd7f1c  ./download_data.sh
 05df893ac20e74c660ab94c2b6664a18  ./external/4DNFIJU9H3YV_HEK293_ATAC.fc.hg38.bw
 0dd09f16a3b5ef2306cba09b377166e1  ./external/4DNFIXKN3IJB_HEK293_ATAC.optimal.hg38.bb
 79533a6550e9126d87e21f5713b5f4d2  ./external/4DN_HEK293_ATAC.coverage_provenance.tsv

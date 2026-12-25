@@ -1,17 +1,28 @@
 #!/bin/bash
 # Fetches the data files that are too large for the git repository.
 # Run from the data/ directory. Public sources are downloaded directly; the
-# tracks of this study come from GEO series GSE358505. The derived external
-# tracks (mm39 lifts / re-processing of published data and TOBIAS-corrected
-# signal) can be regenerated with the scripts in ../pipeline/ (see
-# ../pipeline/README.md) or fetched from the archive given in ZENODO below.
+# tracks of this study come from GEO series GSE358505. Derived tracks are
+# fetched individually from the versioned Zenodo record, not the code ZIP.
 set -euo pipefail
 
-ZENODO="https://zenodo.org/records/XXXXXXX/files"   # derived tracks (fill in once the record is live)
+ZENODO="https://zenodo.org/records/25642654/files"
 GEO="https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM10264nnn"
 
 get() {  # get <url> <target>
-  if [ -s "$2" ]; then echo "exists: $2"; else echo "fetching $2"; curl -L -o "$2" "$1"; fi
+  if [ -s "$2" ]; then
+    echo "exists: $2"
+  else
+    echo "fetching $2"
+    mkdir -p tmp
+    local partial
+    partial=$(mktemp "tmp/download.XXXXXXXX")
+    if curl --fail --location --output "$partial" "$1"; then
+      mv "$partial" "$2"
+    else
+      rm -f "$partial"
+      return 1
+    fi
+  fi
 }
 
 # --- public, unchanged -----------------------------------------------------
@@ -19,12 +30,6 @@ get "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/78
     external/4DNFIJU9H3YV_HEK293_ATAC.fc.hg38.bw
 get "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/a57d71bf-937f-4720-897b-1ff4ae8527ed/4DNFIXKN3IJB.bb" \
     external/4DNFIXKN3IJB_HEK293_ATAC.optimal.hg38.bb
-if [ ! -s external/4DN_HEK293_ATAC.rep1.mean1.hg38.bw ] || [ ! -s external/4DN_HEK293_ATAC.rep2.mean1.hg38.bw ]; then
-    mkdir -p tmp
-    get "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/9214d833-861f-4735-8ca0-7e9cbb1e4511/4DNFI8XQ2M8X.bed.gz" tmp/4DNFI8XQ2M8X.bed.gz
-    get "https://4dn-open-data-public.s3.amazonaws.com/fourfront-webprod/wfoutput/0dec8e45-48ce-44c6-8f5b-7ecd79ee7273/4DNFIJG7OLQ4.bed.gz" tmp/4DNFIJG7OLQ4.bed.gz
-    python3 ../pipeline/make_4dn_atac_coverage.py tmp/4DNFI8XQ2M8X.bed.gz tmp/4DNFIJG7OLQ4.bed.gz
-fi
 get "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8590nnn/GSM8590390/suppl/GSM8590390_THC0720GPZN_MAX_ChIP1_hg38_PE.bw" \
     external/GSM8590390_THC0720GPZN_MAX_ChIP1_hg38_PE.bw
 
@@ -46,6 +51,8 @@ GSM10264521 mESC-4d-LIF2i_CxxC-CnT         mm39
 EOF
 
 # --- derived tracks (Zenodo) ------------------------------------------------
+get "$ZENODO/4DN_HEK293_ATAC.rep1.mean1.hg38.bw"    external/4DN_HEK293_ATAC.rep1.mean1.hg38.bw
+get "$ZENODO/4DN_HEK293_ATAC.rep2.mean1.hg38.bw"    external/4DN_HEK293_ATAC.rep2.mean1.hg38.bw
 get "$ZENODO/mESC_CxxC-CnT_corrected.bw"            mesc/tobias/mESC_CxxC-CnT_corrected.bw
 get "$ZENODO/mESC-4d-LIF2i_CxxC-CnT_corrected.bw"   mesc/tobias/mESC-4d-LIF2i_CxxC-CnT_corrected.bw
 get "$ZENODO/GSM4766183_ESC_ATAC.bs5.mm39.bw"       external/GSM4766183_ESC_ATAC.bs5.mm39.bw

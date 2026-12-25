@@ -62,7 +62,7 @@ CxxC-CnT BAMs:
   `ESC_ATAC_1_peak_*`); peaks with MACS score > 57 were used.
 * `make_4dn_atac_coverage.py` + `tagalign_events.cpp` — read-mate coverage of
   the two 4DN HEK293 ATAC-seq replicates, scaled to genome mean 1
-  (`4DN_ATAC_provenance.md`); run by `data/download_data.sh`.
+  (`4DN_ATAC_provenance.md`); the downloader fetches the derived tracks from Zenodo.
 * `prepare_hek293_rrbs_sites.py` — per-site RRBS table (coverage, % methylation)
   used for the coverage-weighted island methylation of Fig. 1C / S1C.
 * `cpg_island_coverage.py` — exact bigWig signal integrals within CpG islands

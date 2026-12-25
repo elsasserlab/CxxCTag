@@ -6,8 +6,10 @@ all files are in `md5sums.txt` (`cd data && md5sum -c md5sums.txt`).
 Files larger than GitHub's 100 MB limit are **not committed** (see
 `.gitignore`); run `data/download_data.sh` to fetch them (GEO series
 [GSE358505](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE358505) for
-this study's tracks, public sources for the others), or regenerate the derived
-ones with the scripts in `pipeline/`.
+this study's tracks, and [Zenodo 10.5281/zenodo.25642654](https://doi.org/10.5281/zenodo.25642654)
+for seven derived bigWigs). The downloader fetches only missing files, directly,
+without downloading the Zenodo code ZIP. The original 4DN fold-change and GEO
+MAX ChIP-seq tracks are fetched from their source repositories.
 
 ## hek293/ — HEK293T CxxC-CnT / MBD-CnT (hg38), this study
 
