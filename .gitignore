@@ -1,0 +1,26 @@
+# files > 100 MB (fetch with data/download_data.sh or regenerate with pipeline/)
+data/external/4DNFIJU9H3YV_HEK293_ATAC.fc.hg38.bw
+data/external/4DN_HEK293_ATAC.rep1.mean1.hg38.bw
+data/external/4DN_HEK293_ATAC.rep2.mean1.hg38.bw
+data/external/GSM8590390_THC0720GPZN_MAX_ChIP1_hg38_PE.bw
+data/external/GSM4766183_ESC_ATAC.bs5.mm39.bw
+data/external/GSM1127953_DNA_CpG_E14_serum_rep.bedGraph.mm39.bw
+data/genome/CpG_density.100bp.mm39.bw
+data/mesc/tobias/mESC_CxxC-CnT_corrected.bw
+data/mesc/tobias/mESC-4d-LIF2i_CxxC-CnT_corrected.bw
+
+# > 50 MB; available from GEO (data/download_data.sh)
+data/mesc/mESC_CxxC-CnT.rpgc.bw
+data/mesc/mESC-4d-LIF2i_CxxC-CnT.rpgc.bw
+
+# scratch of data/download_data.sh
+data/tmp/
+
+# Keep panel PDFs, but not intermediate outputs or assembled figures.
+/*/output/*
+!/*/output/*.pdf
+/figures/
+Rplots.pdf
+.Rhistory
+.RData
+.DS_Store

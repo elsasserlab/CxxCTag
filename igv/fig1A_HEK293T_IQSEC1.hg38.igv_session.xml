@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- IGV session; open with File > Open Session (paths are relative to this file). -->
+<Session genome="hg38" locus="chr3:12880000-13010000" version="8">
+    <Resources>
+        <Resource path="../data/hek293/HEK293T_CxxC-CnT_lowsalt_rep1.rpgc.bw"/>
+        <Resource path="../data/hek293/HEK293T_CxxC-CnT_lowsalt_rep2.rpgc.bw"/>
+        <Resource path="../data/hek293/HEK293T_CxxC-CnT_highsalt_rep1.rpgc.bw"/>
+        <Resource path="../data/hek293/HEK293T_CxxC-CnT_highsalt_rep2.rpgc.bw"/>
+        <Resource path="../data/hek293/HEK293T_MBD-CnT_highsalt_rep1.rpgc.bw"/>
+        <Resource path="../data/external/4DNFIJU9H3YV_HEK293_ATAC.fc.hg38.bw"/>
+        <Resource path="../data/external/ENCFF001TMS_HEK293_RRBS.me-plus.hg38.bw"/>
+        <Resource path="../data/external/ENCFF001TMS_HEK293_RRBS.me-minus.hg38.bw"/>
+        <Resource path="../data/genome/CpG_islands.hg38.bed"/>
+    </Resources>
+    <Panel name="DataPanel">
+        <Track attributeKey="CxxC-CnT low salt rep1 (150 mM NaCl)" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="0,153,0" displayMode="COLLAPSED" fontSize="10" id="../data/hek293/HEK293T_CxxC-CnT_lowsalt_rep1.rpgc.bw" name="CxxC-CnT low salt rep1 (150 mM NaCl)" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="300" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="CxxC-CnT low salt rep2" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="0,153,0" displayMode="COLLAPSED" fontSize="10" id="../data/hek293/HEK293T_CxxC-CnT_lowsalt_rep2.rpgc.bw" name="CxxC-CnT low salt rep2" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="300" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="CxxC-CnT high salt rep1 (300 mM NaCl)" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="0,153,0" displayMode="COLLAPSED" fontSize="10" id="../data/hek293/HEK293T_CxxC-CnT_highsalt_rep1.rpgc.bw" name="CxxC-CnT high salt rep1 (300 mM NaCl)" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="300" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="CxxC-CnT high salt rep2" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="0,153,0" displayMode="COLLAPSED" fontSize="10" id="../data/hek293/HEK293T_CxxC-CnT_highsalt_rep2.rpgc.bw" name="CxxC-CnT high salt rep2" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="300" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="MBD-CnT (300 mM NaCl)" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="204,51,0" displayMode="COLLAPSED" fontSize="10" id="../data/hek293/HEK293T_MBD-CnT_highsalt_rep1.rpgc.bw" name="MBD-CnT (300 mM NaCl)" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="300" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="ATAC HEK293 4DN (fold enrichment)" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="80,80,80" displayMode="COLLAPSED" fontSize="10" id="../data/external/4DNFIJU9H3YV_HEK293_ATAC.fc.hg38.bw" name="ATAC HEK293 4DN (fold enrichment)" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="20" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="RRBS methylated CpG (%)" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="255,0,0" displayMode="COLLAPSED" fontSize="10" id="../data/external/ENCFF001TMS_HEK293_RRBS.me-plus.hg38.bw" name="RRBS methylated CpG (%)" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="100" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="RRBS unmethylated CpG (%)" autoScale="false" clazz="org.broad.igv.track.DataSourceTrack" color="0,170,0" displayMode="COLLAPSED" fontSize="10" id="../data/external/ENCFF001TMS_HEK293_RRBS.me-minus.hg38.bw" name="RRBS unmethylated CpG (%)" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="100" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="CpG islands" clazz="org.broad.igv.track.FeatureTrack" color="0,0,178" displayMode="COLLAPSED" fontSize="10" id="../data/genome/CpG_islands.hg38.bed" name="CpG islands" visible="true"/>
+    </Panel>
+    <Panel name="FeaturePanel">
+        <Track attributeKey="Reference sequence" clazz="org.broad.igv.track.SequenceTrack" fontSize="10" id="Reference sequence" name="Reference sequence" visible="true"/>
+        <Track attributeKey="Gene" clazz="org.broad.igv.track.FeatureTrack" fontSize="10" id="hg38_genes" name="Genes" visible="true"/>
+    </Panel>
+</Session>

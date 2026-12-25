@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Session genome="mm39" locus="chr6:122674455-122687602 chr1:75335172-75341276" nextAutoscaleGroup="9" version="8">
+    <Resources>
+        <Resource path="../fig3/output/tobias_score_Sox2_1_DIFF.bw" type="bw"/>
+        <Resource path="../data/mesc/mESC_KDM2A-CnT.rpgc.bw" type="bw"/>
+        <Resource path="../data/mesc/mESC_H3K27ac-CnT.rpgc.bw" type="bw"/>
+        <Resource path="../fig3/output/CxxC_peaks_down_in_4d.bed" type="bed"/>
+        <Resource path="../data/mesc/mESC-4d-LIF2i_CxxC-CnT_peaks.narrowPeak" type="narrowpeak"/>
+        <Resource path="../data/mesc/mESC_CxxC-CnT.rpgc.bw" type="bw"/>
+        <Resource path="../fig3/output/CxxC_peaks_up_in_4d.bed" type="bed"/>
+        <Resource path="../fig3/output/tobias_score_Esrrb_1_ESC.bw" type="bw"/>
+        <Resource path="../fig3/output/tobias_score_Myod1_ESC.bw" type="bw"/>
+        <Resource path="../data/external/GSM1127953_DNA_CpG_E14_serum_rep.bedGraph.mm39.bw" type="bw"/>
+        <Resource path="../fig3/output/tobias_score_Pou5f1Sox2_DIFF.bw" type="bw"/>
+        <Resource path="../fig3/output/tobias_score_Pou5f1Sox2_ESC.bw" type="bw"/>
+        <Resource path="../fig3/output/tobias_score_Myod1_DIFF.bw" type="bw"/>
+        <Resource path="../data/external/GSM4766183_ESC_ATAC.bs5.mm39.bw" type="bw"/>
+        <Resource path="../data/mesc/mESC_H3K4me3-CnT.rpgc.bw" type="bw"/>
+        <Resource path="../fig3/output/tobias_score_Sox2_1_ESC.bw" type="bw"/>
+        <Resource path="../data/mesc/mESC-4d-LIF2i_CxxC-CnT.rpgc.bw" type="bw"/>
+        <Resource path="../fig3/output/tobias_score_Esrrb_1_DIFF.bw" type="bw"/>
+        <Resource path="../data/genome/CpG_density.100bp.mm39.bw" type="bw"/>
+        <Resource path="../data/mesc/mESC_CxxC-CnT_peaks.narrowPeak" type="narrowpeak"/>
+    </Resources>
+    <Panel height="820" name="DataPanel" width="1305">
+        <Track attributeKey="GSM4766183_ESC_ATAC.bs5.mm39.bw" autoScale="true" clazz="org.broad.igv.track.DataSourceTrack" color="0,51,51" fontSize="10" id="../data/external/GSM4766183_ESC_ATAC.bs5.mm39.bw" name="GSM4766183_ESC_ATAC.bs5.mm39.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="118.13367" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track altColor="51,102,0" attributeKey="mESC_H3K4me3-CnT.rpgc.bw" autoScale="true" clazz="org.broad.igv.track.DataSourceTrack" color="204,153,0" fontSize="10" id="../data/mesc/mESC_H3K4me3-CnT.rpgc.bw" name="mESC_H3K4me3-CnT.rpgc.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="151.86" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="mESC_H3K27ac-CnT.rpgc.bw" autoScale="true" clazz="org.broad.igv.track.DataSourceTrack" color="0,102,0" fontSize="10" id="../data/mesc/mESC_H3K27ac-CnT.rpgc.bw" name="mESC_H3K27ac-CnT.rpgc.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="271.984" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="mESC_KDM2A-CnT.rpgc.bw" autoScale="true" clazz="org.broad.igv.track.DataSourceTrack" color="153,51,0" fontSize="10" id="../data/mesc/mESC_KDM2A-CnT.rpgc.bw" name="mESC_KDM2A-CnT.rpgc.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="284.827" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="mESC_CxxC-CnT.rpgc.bw" autoScale="false" autoscaleGroup="1" clazz="org.broad.igv.track.DataSourceTrack" color="0,102,153" fontSize="10" height="60" id="../data/mesc/mESC_CxxC-CnT.rpgc.bw" name="mESC_CxxC-CnT.rpgc.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="84.29737" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="mESC_CxxC-CnT_peaks.narrowPeak" clazz="org.broad.igv.track.FeatureTrack" color="0,102,153" colorScale="ContinuousColorScale;0.0;198.0;255,255,255;0,0,178" displayMode="SQUISHED" fontSize="10" groupByStrand="false" height="20" id="../data/mesc/mESC_CxxC-CnT_peaks.narrowPeak" name="mESC_CxxC-CnT_peaks.narrowPeak" showFeatureNames="false" visible="true"/>
+        <Track attributeKey="mESC-4d-LIF2i_CxxC-CnT.rpgc.bw" autoScale="false" autoscaleGroup="1" clazz="org.broad.igv.track.DataSourceTrack" color="153,0,102" fontSize="10" height="60" id="../data/mesc/mESC-4d-LIF2i_CxxC-CnT.rpgc.bw" name="mESC-4d-LIF2i_CxxC-CnT.rpgc.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="84.29737" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="mESC-4d-LIF2i_CxxC-CnT_peaks.narrowPeak" clazz="org.broad.igv.track.FeatureTrack" color="153,0,102" colorScale="ContinuousColorScale;0.0;259.0;255,255,255;0,0,178" displayMode="SQUISHED" fontSize="10" groupByStrand="false" height="20" id="../data/mesc/mESC-4d-LIF2i_CxxC-CnT_peaks.narrowPeak" name="mESC-4d-LIF2i_CxxC-CnT_peaks.narrowPeak" showFeatureNames="false" visible="true"/>
+        <Track attributeKey="Refseq Curated" clazz="org.broad.igv.track.FeatureTrack" colorScale="ContinuousColorScale;0.0;431.0;255,255,255;0,0,178" fontSize="10" groupByStrand="false" id="https://hgdownload.soe.ucsc.edu/goldenPath/mm39/database/ncbiRefSeqCurated.txt.gz" name="Refseq Curated" visible="true"/>
+        <Track attributeKey="CxxC_peaks_up_in_4d.bed" clazz="org.broad.igv.track.FeatureTrack" fontSize="10" groupByStrand="false" id="../fig3/output/CxxC_peaks_up_in_4d.bed" name="CxxC_peaks_up_in_4d.bed" visible="true"/>
+        <Track attributeKey="CxxC_peaks_down_in_4d.bed" clazz="org.broad.igv.track.FeatureTrack" fontSize="10" groupByStrand="false" id="../fig3/output/CxxC_peaks_down_in_4d.bed" name="CxxC_peaks_down_in_4d.bed" visible="true"/>
+        <Track attributeKey="tobias_score_Pou5f1Sox2_ESC.bw" autoScale="false" autoscaleGroup="5" clazz="org.broad.igv.track.DataSourceTrack" color="0,102,102" colorScale="ContinuousColorScale;0.0;1.328320026397705;255,255,255;0,0,178" fontSize="10" id="../fig3/output/tobias_score_Pou5f1Sox2_ESC.bw" name="tobias_score_Pou5f1Sox2_ESC.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="1.32832" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="tobias_score_Pou5f1Sox2_DIFF.bw" autoScale="false" autoscaleGroup="5" clazz="org.broad.igv.track.DataSourceTrack" color="153,0,102" colorScale="ContinuousColorScale;0.0;1.328320026397705;255,255,255;0,0,178" fontSize="10" id="../fig3/output/tobias_score_Pou5f1Sox2_DIFF.bw" name="tobias_score_Pou5f1Sox2_DIFF.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="1.32832" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="tobias_score_Myod1_ESC.bw" autoScale="false" autoscaleGroup="7" clazz="org.broad.igv.track.DataSourceTrack" color="0,102,102" fontSize="10" id="../fig3/output/tobias_score_Myod1_ESC.bw" name="tobias_score_Myod1_ESC.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="0.50728" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="tobias_score_Myod1_DIFF.bw" autoScale="false" autoscaleGroup="7" clazz="org.broad.igv.track.DataSourceTrack" color="153,0,102" fontSize="10" id="../fig3/output/tobias_score_Myod1_DIFF.bw" name="tobias_score_Myod1_DIFF.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="0.50728" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="tobias_score_Sox2_1_ESC.bw" autoScale="false" autoscaleGroup="8" clazz="org.broad.igv.track.DataSourceTrack" color="0,102,102" fontSize="10" id="../fig3/output/tobias_score_Sox2_1_ESC.bw" name="tobias_score_Sox2_1_ESC.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="0.56956" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="tobias_score_Sox2_1_DIFF.bw" autoScale="false" autoscaleGroup="8" clazz="org.broad.igv.track.DataSourceTrack" color="153,0,102" fontSize="10" id="../fig3/output/tobias_score_Sox2_1_DIFF.bw" name="tobias_score_Sox2_1_DIFF.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="0.56956" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="tobias_score_Esrrb_1_ESC.bw" autoScale="false" autoscaleGroup="6" clazz="org.broad.igv.track.DataSourceTrack" color="0,102,102" fontSize="10" id="../fig3/output/tobias_score_Esrrb_1_ESC.bw" name="tobias_score_Esrrb_1_ESC.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="0.62709" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="tobias_score_Esrrb_1_DIFF.bw" autoScale="false" autoscaleGroup="6" clazz="org.broad.igv.track.DataSourceTrack" color="153,0,102" fontSize="10" id="../fig3/output/tobias_score_Esrrb_1_DIFF.bw" name="tobias_score_Esrrb_1_DIFF.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="0.62709" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="CpG_density.100bp.mm39.bw" autoScale="true" clazz="org.broad.igv.track.DataSourceTrack" color="153,153,153" colorScale="ContinuousColorScale;0.0;0.15000000596046448;255,255,255;0,0,178" fontSize="10" id="../data/genome/CpG_density.100bp.mm39.bw" name="CpG_density.100bp.mm39.bw" renderer="BAR_CHART" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="0.15" minimum="0.0" type="LINEAR"/>
+        </Track>
+        <Track attributeKey="GSM1127953_DNA_CpG_E14_serum_rep.bedGraph.mm39.bw" autoScale="true" clazz="org.broad.igv.track.DataSourceTrack" colorScale="ContinuousColorScale;0.05;0.0;0.05;0.125;255,51,51;255,255,255;0,0,178" fontSize="10" height="20" id="../data/external/GSM1127953_DNA_CpG_E14_serum_rep.bedGraph.mm39.bw" name="GSM1127953_DNA_CpG_E14_serum_rep.bedGraph.mm39.bw" renderer="HEATMAP" visible="true" windowFunction="mean">
+            <DataRange baseline="0.0" drawBaseline="true" flipAxis="false" maximum="1.0" minimum="0.0" type="LINEAR"/>
+        </Track>
+    </Panel>
+    <Panel height="86" name="FeaturePanel" width="1305">
+        <Track attributeKey="Reference sequence" clazz="org.broad.igv.track.SequenceTrack" fontSize="10" id="Reference sequence" name="Reference sequence" sequenceTranslationStrandValue="+" shouldShowTranslation="false" visible="true"/>
+    </Panel>
+    <PanelLayout dividerFractions="0.8701854493580599"/>
+    <Regions>
+        <Region chromosome="chr3" end="34709553" start="34700834"/>
+        <Region chromosome="chr6" end="122748700" start="122738486"/>
+        <Region chromosome="chr6" end="122687602" start="122674454"/>
+        <Region chromosome="chr17" end="35822177" start="35812272"/>
+        <Region chromosome="chr17" end="35805957" start="35795588"/>
+        <Region chromosome="chr17" end="35787345" start="35776377"/>
+        <Region chromosome="chr7" end="46028960" start="46025267"/>
+        <Region chromosome="chr7" end="62119161" start="62109419"/>
+        <Region chromosome="chr1" end="66985547" start="66971322"/>
+        <Region chromosome="chr1" end="75341276" start="75335171"/>
+        <Region chromosome="chr15" end="38082366" start="38074744"/>
+    </Regions>
+    <GeneList name="Regions of Interest">
+        chr6:122674455-122687602
+chr7:46025268-46028960
+chr1:75335172-75341276
+
+        <Frame chr="chr6" end="1.2268767345652173E8" name="chr6:122674455-122687602" start="1.2267452545652173E8"/>
+        <Frame chr="chr7" end="4.602896E7" name="chr7:46025268-46028960" start="4.6025267E7"/>
+        <Frame chr="chr1" end="7.5341276E7" name="chr1:75335172-75341276" start="7.5335171E7"/>
+    </GeneList>
+    <HiddenAttributes>
+        <Attribute name="DATA FILE"/>
+        <Attribute name="DATA TYPE"/>
+        <Attribute name="NAME"/>
+    </HiddenAttributes>
+</Session>
